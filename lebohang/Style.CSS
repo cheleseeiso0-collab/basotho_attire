@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Morija Arts and Cultural festival</title>
+	<link rel="stylesheet" type="style.css">
+</head>
+<body>
+	body
+	 {
+		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+		margin:0
+		line-heigt: 1.6;
+		color: blue;
+}
+nav ul {
+	bacground: lightgreen;
+	padding: 15px 0;
+}
+ul {
+	display: flex;
+	justify-content: center;
+	list-style: none;
+	margin: 0;
+}
+nav ul li a {color: hotpink;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 0 20px;
+}
+hero-banner {
+	background color: hotpink;
+	background-size: cover;
+	height: flex;
+	align-items: center;
+	justify-content: center;
+	color: aqua;
+	text-align: center:
+}
+main {
+	max-width: 900px;
+	margin: 40px auto;
+	padding: 0 20px;
+}
+info-box {
+	background: lightgreen;
+	padding: 20px;
+	margin: 10px 0;
+	border-left: 5px solid #2c3e50
+}
+header
+h1,h2 {
+	color: red;
+	
+}
+section
+
+	table {
+		width: 50%;
+		border-collapse: collapse;
+		margin-bottom: 20px;
+	}
+	
+
+	<!--Navigation Menu-->
+	<nav>
+		<div class="logo">Visit Lesotho </div>
+	<ul class="nav-links">
+		<li><a href="index.html" class="active">Home</a></li>
+		<li><a href="about.html">About</li>
+		<li><a href="schedule.html">Schedule</a></li>
+		<li><a href="tickets.html">Tickets</a></li>
+		<li><a href="contact.html">Contact</a></li>
+
+	</ul>
+	</nav>
+	<!--Attractive Banner-->
+	<header class="hero">
+		<div class="hero-text">
+			<h1>Morija Arts and Cultural Festival</h1>
+			<p>Experience the Heartbeat of the Kingdom in the Sky</p>
+			<a href="tickets.html" class="btn">Get Tickets</a>
+
+		</div>
+	</header>
+	<!--Event Overview-->
+	<main class="container">
+		<section class="overview">
+			<h2> Experience Basotho Culture</h2>
+			<p>Join us for a four-day celebration of Basotho heritage. From traditional music and dance to local crafts and food heritage festival, this event attracts both local and internationaltourists seeking an authentic cultural experience.</p>
+		
+		</section>
+	</main>
+<hr>
+<!--Event Date and location-->
+<section class="event-info">
+	<div class="info-card">
+		<h3>Location</h3>
+		<p> Thursday, 23rd September - <br>Sunday, 26th Septeber 2026</p>
+	</div>
+	<div class="info-card">
+		<h3>Locaion</h3>
+		<p>Morija Museum and Archives Grounds, <br>Morija Lesotho</p>
+		
+	</div>
+</section>
+<footer>
+	<p>&copy; 2026 Tourism Lesotho. All rights reserved -</p>
+</footer>
+
+</body>
+</html>
